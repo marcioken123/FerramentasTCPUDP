@@ -1,0 +1,152 @@
+
+--------------------------------2024/5/16 15:54:30--------------------------------
+A memory block has been leaked. The size is: 36
+
+This block was allocated by thread 0x4044, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+53290A [Unknown function at TMethodImplementationIntercept]
+64797B [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+6479CC [Unknown function at TMethodImplementationIntercept]
+76DEFCC9 [BaseThreadInitThunk]
+77D47CBE [RtlGetAppContainerNamedObjectPath]
+
+The block is currently used for an object of class: TIdCriticalSection
+
+The allocation number is: 1174
+
+Current memory dump of 256 bytes starting at pointer address 7FDB26D0:
+EC B4 60 00 FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 D0 07 00 02 00 00 00 00
+3C E2 27 25 80 80 80 80 00 00 00 00 B1 27 DB 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+9D 04 00 00 A2 6E 40 00 B3 9C 40 00 E4 9E 40 00 2D F2 40 00 0D 7C D6 77 34 7C D6 77 0D 7C D6 77
+34 7C D6 77 46 0A DC 77 BB FD DB 77 90 FD DB 77 44 40 00 00 44 40 00 00 BE 6E 40 00 6D 9D 40 00
+52 99 40 00 8B 51 62 00 1C 97 40 00 2D 9B 40 00 12 7A 64 00 C9 FC DE 76 BE 7C D4 77 8E 7C D4 77
+00 00 00 00 22 00 00 00 B0 04 02 00 E8 DC 5F 30 B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80
+80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 17 23 A0 CF 80 80 00 00 00 00 C1 34 DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 A1 04 00 00 11 6F 40 00 15 BF 40 00 A7 B0 D2 00
+ì  ´  `  .  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  .  .  .  .  .  .  .  .  .  .  .  .  Ð  .  .  .  .  .  .  .
+<  â  '  %  €  €  €  €  .  .  .  .  ±  '  Û    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  .  .  .  ¢  n  @  .  ³  œ  @  .  ä  ž  @  .  -  ò  @  .  .  |  Ö  w  4  |  Ö  w  .  |  Ö  w
+4  |  Ö  w  F  .  Ü  w  »  ý  Û  w    ý  Û  w  D  @  .  .  D  @  .  .  ¾  n  @  .  m    @  .
+R  ™  @  .  ‹  Q  b  .  .  —  @  .  -  ›  @  .  .  z  d  .  É  ü  Þ  v  ¾  |  Ô  w  Ž  |  Ô  w
+.  .  .  .  "  .  .  .  °  .  .  .  è  Ü  _  0  ´  {  Ó  .  €  €  €  €  €  €  €  €  €  €  €  €
+€  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  .  #     Ï  €  €  .  .  .  .  Á  4  Û  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ¡  .  .  .  .  o  @  .  .  ¿  @  .  §  °  Ò  .
+
+--------------------------------2024/5/16 15:56:50--------------------------------
+A memory block has been leaked. The size is: 36
+
+This block was allocated by thread 0x3D24, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+53290A [Unknown function at TMethodImplementationIntercept]
+64797B [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+6479CC [Unknown function at TMethodImplementationIntercept]
+76DEFCC9 [BaseThreadInitThunk]
+77D47CBE [RtlGetAppContainerNamedObjectPath]
+
+The block is currently used for an object of class: TIdCriticalSection
+
+The allocation number is: 1174
+
+Current memory dump of 256 bytes starting at pointer address 7FDB26D0:
+EC B4 60 00 FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 D0 07 00 02 00 00 00 00
+7C E8 27 25 80 80 80 80 00 00 00 00 B1 27 DB 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+9D 04 00 00 A2 6E 40 00 B3 9C 40 00 E4 9E 40 00 2D F2 40 00 0D 7C D6 77 34 7C D6 77 0D 7C D6 77
+34 7C D6 77 46 0A DC 77 BB FD DB 77 90 FD DB 77 24 3D 00 00 24 3D 00 00 BE 6E 40 00 6D 9D 40 00
+52 99 40 00 8B 51 62 00 1C 97 40 00 2D 9B 40 00 12 7A 64 00 C9 FC DE 76 BE 7C D4 77 8E 7C D4 77
+00 00 00 00 22 00 00 00 B0 04 02 00 A8 D6 5F 30 B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80
+80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 57 29 A0 CF 80 80 00 00 00 00 C1 34 DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 A1 04 00 00 11 6F 40 00 15 BF 40 00 A7 B0 D2 00
+ì  ´  `  .  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  .  .  .  .  .  .  .  .  .  .  .  .  Ð  .  .  .  .  .  .  .
+|  è  '  %  €  €  €  €  .  .  .  .  ±  '  Û    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  .  .  .  ¢  n  @  .  ³  œ  @  .  ä  ž  @  .  -  ò  @  .  .  |  Ö  w  4  |  Ö  w  .  |  Ö  w
+4  |  Ö  w  F  .  Ü  w  »  ý  Û  w    ý  Û  w  $  =  .  .  $  =  .  .  ¾  n  @  .  m    @  .
+R  ™  @  .  ‹  Q  b  .  .  —  @  .  -  ›  @  .  .  z  d  .  É  ü  Þ  v  ¾  |  Ô  w  Ž  |  Ô  w
+.  .  .  .  "  .  .  .  °  .  .  .  ¨  Ö  _  0  ´  {  Ó  .  €  €  €  €  €  €  €  €  €  €  €  €
+€  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  W  )     Ï  €  €  .  .  .  .  Á  4  Û  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ¡  .  .  .  .  o  @  .  .  ¿  @  .  §  °  Ò  .
+
+--------------------------------2024/5/16 17:22:30--------------------------------
+A memory block has been leaked. The size is: 36
+
+This block was allocated by thread 0x24D4, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+53290A [Unknown function at TMethodImplementationIntercept]
+64797B [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+6479CC [Unknown function at TMethodImplementationIntercept]
+76DEFCC9 [BaseThreadInitThunk]
+77D47CBE [RtlGetAppContainerNamedObjectPath]
+
+The block is currently used for an object of class: TIdCriticalSection
+
+The allocation number is: 1174
+
+Current memory dump of 256 bytes starting at pointer address 7FDB26D0:
+EC B4 60 00 FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 D0 07 00 02 00 00 00 00
+1C 19 28 25 80 80 80 80 00 00 00 00 B1 27 DB 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+9D 04 00 00 A2 6E 40 00 B3 9C 40 00 E4 9E 40 00 2D F2 40 00 0D 7C D6 77 34 7C D6 77 0D 7C D6 77
+34 7C D6 77 46 0A DC 77 BB FD DB 77 90 FD DB 77 D4 24 00 00 D4 24 00 00 BE 6E 40 00 6D 9D 40 00
+52 99 40 00 8B 51 62 00 1C 97 40 00 2D 9B 40 00 12 7A 64 00 C9 FC DE 76 BE 7C D4 77 8E 7C D4 77
+00 00 00 00 22 00 00 00 B0 04 02 00 08 A6 5F 30 B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80
+80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 F7 59 A0 CF 80 80 00 00 00 00 C1 34 DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 A1 04 00 00 11 6F 40 00 15 BF 40 00 A7 B0 D2 00
+ì  ´  `  .  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  .  .  .  .  .  .  .  .  .  .  .  .  Ð  .  .  .  .  .  .  .
+.  .  (  %  €  €  €  €  .  .  .  .  ±  '  Û    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  .  .  .  ¢  n  @  .  ³  œ  @  .  ä  ž  @  .  -  ò  @  .  .  |  Ö  w  4  |  Ö  w  .  |  Ö  w
+4  |  Ö  w  F  .  Ü  w  »  ý  Û  w    ý  Û  w  Ô  $  .  .  Ô  $  .  .  ¾  n  @  .  m    @  .
+R  ™  @  .  ‹  Q  b  .  .  —  @  .  -  ›  @  .  .  z  d  .  É  ü  Þ  v  ¾  |  Ô  w  Ž  |  Ô  w
+.  .  .  .  "  .  .  .  °  .  .  .  .  ¦  _  0  ´  {  Ó  .  €  €  €  €  €  €  €  €  €  €  €  €
+€  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  ÷  Y     Ï  €  €  .  .  .  .  Á  4  Û  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ¡  .  .  .  .  o  @  .  .  ¿  @  .  §  °  Ò  .
+
+--------------------------------2024/5/16 17:26:37--------------------------------
+A memory block has been leaked. The size is: 36
+
+This block was allocated by thread 0x420C, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+53290A [Unknown function at TMethodImplementationIntercept]
+64797B [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+6479CC [Unknown function at TMethodImplementationIntercept]
+76DEFCC9 [BaseThreadInitThunk]
+77D47CBE [RtlGetAppContainerNamedObjectPath]
+
+The block is currently used for an object of class: TIdCriticalSection
+
+The allocation number is: 1174
+
+Current memory dump of 256 bytes starting at pointer address 7FDB26D0:
+EC B4 60 00 FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 D0 07 00 02 00 00 00 00
+AC DE 27 25 80 80 80 80 00 00 00 00 B1 27 DB 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+9D 04 00 00 A2 6E 40 00 B3 9C 40 00 E4 9E 40 00 2D F2 40 00 0D 7C D6 77 34 7C D6 77 0D 7C D6 77
+34 7C D6 77 46 0A DC 77 BB FD DB 77 90 FD DB 77 0C 42 00 00 0C 42 00 00 BE 6E 40 00 6D 9D 40 00
+52 99 40 00 8B 51 62 00 1C 97 40 00 2D 9B 40 00 12 7A 64 00 C9 FC DE 76 BE 7C D4 77 8E 7C D4 77
+00 00 00 00 22 00 00 00 B0 04 02 00 78 E0 5F 30 B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80
+80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 87 1F A0 CF 80 80 00 00 00 00 C1 34 DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 A1 04 00 00 11 6F 40 00 15 BF 40 00 A7 B0 D2 00
+ì  ´  `  .  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  ÿ  .  .  .  .  .  .  .  .  .  .  .  .  Ð  .  .  .  .  .  .  .
+¬  Þ  '  %  €  €  €  €  .  .  .  .  ±  '  Û    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+  .  .  .  ¢  n  @  .  ³  œ  @  .  ä  ž  @  .  -  ò  @  .  .  |  Ö  w  4  |  Ö  w  .  |  Ö  w
+4  |  Ö  w  F  .  Ü  w  »  ý  Û  w    ý  Û  w  .  B  .  .  .  B  .  .  ¾  n  @  .  m    @  .
+R  ™  @  .  ‹  Q  b  .  .  —  @  .  -  ›  @  .  .  z  d  .  É  ü  Þ  v  ¾  |  Ô  w  Ž  |  Ô  w
+.  .  .  .  "  .  .  .  °  .  .  .  x  à  _  0  ´  {  Ó  .  €  €  €  €  €  €  €  €  €  €  €  €
+€  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  €  ‡  .     Ï  €  €  .  .  .  .  Á  4  Û  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ¡  .  .  .  .  o  @  .  .  ¿  @  .  §  °  Ò  .

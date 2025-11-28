@@ -1,0 +1,228 @@
+
+--------------------------------2024/5/16 9:47:07--------------------------------
+A memory block has been leaked. The size is: 36
+
+This block was allocated by thread 0x2940, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+532C0A [Unknown function at TMethodImplementationIntercept]
+6518F0 [Unknown function at TMethodImplementationIntercept]
+65199B [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+651A20 [Unknown function at TMethodImplementationIntercept]
+76DEFCC9 [BaseThreadInitThunk]
+
+The block is currently used for an object of class: TIdCriticalSection
+
+The allocation number is: 1176
+
+Current memory dump of 256 bytes starting at pointer address 7FDB28E0:
+D8 10 61 00 FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 D0 07 00 02 00 00 00 00
+42 4F 04 14 80 80 80 80 00 00 00 00 C1 29 DB 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+9F 04 00 00 A2 6E 40 00 B3 9C 40 00 E4 9E 40 00 2D F2 40 00 0D 7C D6 77 34 7C D6 77 0D 7C D6 77
+34 7C D6 77 46 0A DC 77 BB FD DB 77 90 FD DB 77 40 29 00 00 40 29 00 00 BE 6E 40 00 6D 9D 40 00
+52 99 40 00 7F AE 62 00 1C 97 40 00 2D 9B 40 00 66 1A 65 00 C9 FC DE 76 BE 7C D4 77 8E 7C D4 77
+00 00 00 00 22 00 00 00 B0 04 02 00 3A AE 60 30 B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80
+80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 C5 51 9F CF 80 80 00 00 00 00 D1 36 DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 A3 04 00 00 11 6F 40 00 15 BF 40 00 A7 B0 D2 00
+ÿ  .  a  .  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  .  .  .  .  .  .  .  .  .  .  .  .  –  .  .  .  .  .  .  .
+B  O  .  .  Ä  Ä  Ä  Ä  .  .  .  .  ¡  )  €    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+ü  .  .  .  ¢  n  @  .  ≥  ú  @  .  ‰  û  @  .  -  Ú  @  .  .  |  ÷  w  4  |  ÷  w  .  |  ÷  w
+4  |  ÷  w  F  .  ‹  w  ª  ˝  €  w  ê  ˝  €  w  @  )  .  .  @  )  .  .  æ  n  @  .  m  ù  @  .
+R  ô  @  .    Æ  b  .  .  ó  @  .  -  õ  @  .  f  .  e  .  …  ¸  ﬁ  v  æ  |  ‘  w  é  |  ‘  w
+.  .  .  .  "  .  .  .  ∞  .  .  .  :  Æ  `  0  ¥  {  ”  .  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä
+Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  ≈  Q  ü  œ  Ä  Ä  .  .  .  .  —  6  €  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  £  .  .  .  .  o  @  .  .  ø  @  .  ß  ∞  “  .
+
+--------------------------------2024/5/16 9:47:07--------------------------------
+A memory block has been leaked. The size is: 36
+
+This block was allocated by thread 0x2940, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+532C0A [Unknown function at TMethodImplementationIntercept]
+407DE4 
+62E4B3 [Unknown function at TMethodImplementationIntercept]
+6519F1 [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+651A20 [Unknown function at TMethodImplementationIntercept]
+
+The block is currently used for an object of class: TIdCriticalSection
+
+The allocation number is: 1189
+
+Current memory dump of 256 bytes starting at pointer address 7FDB2AF0:
+D8 10 61 00 FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 D0 07 00 02 00 00 00 00
+46 8A 0D 7C 80 80 80 80 00 00 00 00 01 27 DB 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+A6 04 00 00 A2 6E 40 00 B3 9C 40 00 40 A1 40 00 F9 34 60 00 3D 1A 65 00 C9 FC DE 76 BE 7C D4 77
+8E 7C D4 77 00 00 00 00 00 00 00 00 00 00 00 00 40 29 00 00 40 29 00 00 BE 6E 40 00 6D 9D 40 00
+D5 B0 40 00 F9 AF 40 00 79 7F 40 00 F2 7D 40 00 F5 85 40 00 29 1D 60 00 EF 7E 40 00 56 59 55 00
+4C 75 55 00 24 00 00 00 B0 04 02 00 0D D4 FB EA B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80
+80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 F2 2B 04 15 00 00 00 00 91 2E DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 AA 04 00 00 A2 6E 40 00 DB 7D 40 00 AA 85 40 00
+ÿ  .  a  .  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  .  .  .  .  .  .  .  .  .  .  .  .  –  .  .  .  .  .  .  .
+F  ä  .  |  Ä  Ä  Ä  Ä  .  .  .  .  .  '  €    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+¶  .  .  .  ¢  n  @  .  ≥  ú  @  .  @  °  @  .  ˘  4  `  .  =  .  e  .  …  ¸  ﬁ  v  æ  |  ‘  w
+é  |  ‘  w  .  .  .  .  .  .  .  .  .  .  .  .  @  )  .  .  @  )  .  .  æ  n  @  .  m  ù  @  .
+’  ∞  @  .  ˘  Ø  @  .  y    @  .  Ú  }  @  .  ı  Ö  @  .  )  .  `  .  Ô  ~  @  .  V  Y  U  .
+L  u  U  .  $  .  .  .  ∞  .  .  .  .  ‘  ˚  Í  ¥  {  ”  .  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä
+Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ú  +  .  .  .  .  .  .  ë  .  €  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ™  .  .  .  ¢  n  @  .  €  }  @  .  ™  Ö  @  .
+
+--------------------------------2024/5/16 9:47:07--------------------------------
+A memory block has been leaked. The size is: 20
+
+This block was allocated by thread 0x2940, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+62E49A [Unknown function at TMethodImplementationIntercept]
+634D4F [Unknown function at TMethodImplementationIntercept]
+6519C8 [Unknown function at TMethodImplementationIntercept]
+6519F1 [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+651A20 [Unknown function at TMethodImplementationIntercept]
+
+The block is currently used for an object of class: TIdThreadSafeInteger
+
+The allocation number is: 1188
+
+Current memory dump of 256 bytes starting at pointer address 7FDBDA30:
+0C E3 62 00 F0 2A DB 7F 00 00 00 00 00 00 00 00 07 1E D8 7B 80 80 80 80 00 00 00 00 B1 DE DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 AC 04 00 00 A2 6E 40 00 DB 7D 40 00 AA 85 40 00
+C0 7E 40 00 AA 85 40 00 58 71 55 00 B1 85 54 00 82 48 54 00 88 90 54 00 87 78 5F 00 F6 82 5F 00
+40 29 00 00 40 29 00 00 F9 7D 40 00 F5 85 40 00 01 77 46 00 EF 7E 40 00 BA 71 55 00 EF 7E 40 00
+23 4A 54 00 F9 7D 40 00 F5 85 40 00 F8 8F 46 00 42 93 54 00 14 00 00 00 10 F3 43 00 93 C2 82 86
+B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 6C 3D 7D 79 00 00 00 00 91 BD DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 B4 04 00 00 CA B3 D2 00 6E 6E 40 00 F1 D4 42 00
+AB D6 42 00 02 83 5F 00 FD 3A 60 00 55 1A 65 00 C9 FC DE 76 BE 7C D4 77 8E 7C D4 77 00 00 00 00
+.  „  b  .    *  €    .  .  .  .  .  .  .  .  .  .  ÿ  {  Ä  Ä  Ä  Ä  .  .  .  .  ±  ﬁ  €  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ¨  .  .  .  ¢  n  @  .  €  }  @  .  ™  Ö  @  .
+¿  ~  @  .  ™  Ö  @  .  X  q  U  .  ±  Ö  T  .  Ç  H  T  .  à  ê  T  .  á  x  _  .  ˆ  Ç  _  .
+@  )  .  .  @  )  .  .  ˘  }  @  .  ı  Ö  @  .  .  w  F  .  Ô  ~  @  .  ∫  q  U  .  Ô  ~  @  .
+#  J  T  .  ˘  }  @  .  ı  Ö  @  .  ¯  è  F  .  B  ì  T  .  .  .  .  .  .  Û  C  .  ì  ¬  Ç  Ü
+¥  {  ”  .  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  l  =  }  y  .  .  .  .  ë  Ω  €  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ¥  .  .  .     ≥  “  .  n  n  @  .  Ò  ‘  B  .
+´  ÷  B  .  .  É  _  .  ˝  :  `  .  U  .  e  .  …  ¸  ﬁ  v  æ  |  ‘  w  é  |  ‘  w  .  .  .  .
+
+--------------------------------2024/5/16 11:02:34--------------------------------
+A memory block has been leaked. The size is: 36
+
+This block was allocated by thread 0x37C8, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+532C0A [Unknown function at TMethodImplementationIntercept]
+6518F0 [Unknown function at TMethodImplementationIntercept]
+65199B [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+651A20 [Unknown function at TMethodImplementationIntercept]
+76DEFCC9 [BaseThreadInitThunk]
+
+The block is currently used for an object of class: TIdCriticalSection
+
+The allocation number is: 1176
+
+Current memory dump of 256 bytes starting at pointer address 7FDB28E0:
+D8 10 61 00 FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 D0 07 00 02 00 00 00 00
+32 32 04 14 80 80 80 80 00 00 00 00 C1 29 DB 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+65 10 00 00 F4 9C 40 00 9F A5 40 00 F8 A0 40 00 71 51 41 00 89 7A 61 00 32 77 61 00 F2 68 62 00
+1C 97 40 00 2D 9B 40 00 66 1A 65 00 C9 FC DE 76 C8 37 00 00 C8 37 00 00 BE 6E 40 00 91 9D 40 00
+98 51 41 00 89 7A 61 00 32 77 61 00 F2 68 62 00 1C 97 40 00 2D 9B 40 00 66 1A 65 00 C9 FC DE 76
+BE 7C D4 77 18 00 00 00 E4 04 01 00 EC 05 4C EB B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80
+80 80 80 80 80 80 80 80 13 FA B3 14 80 80 80 80 80 80 80 80 80 80 80 80 00 00 00 00 D1 36 DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 A3 04 00 00 11 6F 40 00 15 BF 40 00 A7 B0 D2 00
+ÿ  .  a  .  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  .  .  .  .  .  .  .  .  .  .  .  .  –  .  .  .  .  .  .  .
+2  2  .  .  Ä  Ä  Ä  Ä  .  .  .  .  ¡  )  €    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+e  .  .  .  Ù  ú  @  .  ü  •  @  .  ¯  †  @  .  q  Q  A  .  â  z  a  .  2  w  a  .  Ú  h  b  .
+.  ó  @  .  -  õ  @  .  f  .  e  .  …  ¸  ﬁ  v  »  7  .  .  »  7  .  .  æ  n  @  .  ë  ù  @  .
+ò  Q  A  .  â  z  a  .  2  w  a  .  Ú  h  b  .  .  ó  @  .  -  õ  @  .  f  .  e  .  …  ¸  ﬁ  v
+æ  |  ‘  w  .  .  .  .  ‰  .  .  .  Ï  .  L  Î  ¥  {  ”  .  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä
+Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  .  ˙  ≥  .  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  .  .  .  .  —  6  €  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  £  .  .  .  .  o  @  .  .  ø  @  .  ß  ∞  “  .
+
+--------------------------------2024/5/16 11:02:34--------------------------------
+A memory block has been leaked. The size is: 36
+
+This block was allocated by thread 0x37C8, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+532C0A [Unknown function at TMethodImplementationIntercept]
+407DE4 
+62E4B3 [Unknown function at TMethodImplementationIntercept]
+6519F1 [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+651A20 [Unknown function at TMethodImplementationIntercept]
+
+The block is currently used for an object of class: TIdCriticalSection
+
+The allocation number is: 1189
+
+Current memory dump of 256 bytes starting at pointer address 7FDB2AF0:
+D8 10 61 00 FF FF FF FF FF FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 D0 07 00 02 00 00 00 00
+BE 7B 0D 7C 80 80 80 80 00 00 00 00 61 54 DB 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+A6 04 00 00 A2 6E 40 00 B3 9C 40 00 40 A1 40 00 F9 34 60 00 3D 1A 65 00 C9 FC DE 76 BE 7C D4 77
+8E 7C D4 77 00 00 00 00 00 00 00 00 00 00 00 00 C8 37 00 00 C8 37 00 00 BE 6E 40 00 6D 9D 40 00
+D5 B0 40 00 F9 AF 40 00 79 7F 40 00 F2 7D 40 00 F5 85 40 00 29 1D 60 00 EF 7E 40 00 56 59 55 00
+4C 75 55 00 24 00 00 00 B0 04 02 00 1D F1 FB EA B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80
+80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 E2 0E 04 15 00 00 00 00 91 2E DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 AA 04 00 00 A2 6E 40 00 DB 7D 40 00 AA 85 40 00
+ÿ  .  a  .  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  ˇ  .  .  .  .  .  .  .  .  .  .  .  .  –  .  .  .  .  .  .  .
+æ  {  .  |  Ä  Ä  Ä  Ä  .  .  .  .  a  T  €    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+¶  .  .  .  ¢  n  @  .  ≥  ú  @  .  @  °  @  .  ˘  4  `  .  =  .  e  .  …  ¸  ﬁ  v  æ  |  ‘  w
+é  |  ‘  w  .  .  .  .  .  .  .  .  .  .  .  .  »  7  .  .  »  7  .  .  æ  n  @  .  m  ù  @  .
+’  ∞  @  .  ˘  Ø  @  .  y    @  .  Ú  }  @  .  ı  Ö  @  .  )  .  `  .  Ô  ~  @  .  V  Y  U  .
+L  u  U  .  $  .  .  .  ∞  .  .  .  .  Ò  ˚  Í  ¥  {  ”  .  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä
+Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  ‚  .  .  .  .  .  .  .  ë  .  €  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ™  .  .  .  ¢  n  @  .  €  }  @  .  ™  Ö  @  .
+
+--------------------------------2024/5/16 11:02:34--------------------------------
+A memory block has been leaked. The size is: 20
+
+This block was allocated by thread 0x37C8, and the stack trace (return addresses) at the time was:
+406EA2 
+407DDB 
+4085AA 
+62E49A [Unknown function at TMethodImplementationIntercept]
+634D4F [Unknown function at TMethodImplementationIntercept]
+6519C8 [Unknown function at TMethodImplementationIntercept]
+6519F1 [Unknown function at TMethodImplementationIntercept]
+409788 
+4097F4 
+41090B [__dbk_fcall_wrapper]
+651A20 [Unknown function at TMethodImplementationIntercept]
+
+The block is currently used for an object of class: TIdThreadSafeInteger
+
+The allocation number is: 1188
+
+Current memory dump of 256 bytes starting at pointer address 7FDBDA30:
+0C E3 62 00 F0 2A DB 7F 00 00 00 00 00 00 00 00 7F 0F D8 7B 80 80 80 80 00 00 00 00 B1 DE DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 AC 04 00 00 A2 6E 40 00 DB 7D 40 00 AA 85 40 00
+C0 7E 40 00 AA 85 40 00 58 71 55 00 B1 85 54 00 82 48 54 00 88 90 54 00 87 78 5F 00 F6 82 5F 00
+C8 37 00 00 C8 37 00 00 F9 7D 40 00 F5 85 40 00 01 77 46 00 EF 7E 40 00 BA 71 55 00 EF 7E 40 00
+23 4A 54 00 F9 7D 40 00 F5 85 40 00 F8 8F 46 00 42 93 54 00 14 00 00 00 10 F3 43 00 A3 DF 82 86
+B4 7B D3 00 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 5C 20 7D 79 00 00 00 00 91 BD DB 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 B4 04 00 00 CA B3 D2 00 6E 6E 40 00 F1 D4 42 00
+AB D6 42 00 02 83 5F 00 FD 3A 60 00 55 1A 65 00 C9 FC DE 76 BE 7C D4 77 8E 7C D4 77 00 00 00 00
+.  „  b  .    *  €    .  .  .  .  .  .  .  .    .  ÿ  {  Ä  Ä  Ä  Ä  .  .  .  .  ±  ﬁ  €  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ¨  .  .  .  ¢  n  @  .  €  }  @  .  ™  Ö  @  .
+¿  ~  @  .  ™  Ö  @  .  X  q  U  .  ±  Ö  T  .  Ç  H  T  .  à  ê  T  .  á  x  _  .  ˆ  Ç  _  .
+»  7  .  .  »  7  .  .  ˘  }  @  .  ı  Ö  @  .  .  w  F  .  Ô  ~  @  .  ∫  q  U  .  Ô  ~  @  .
+#  J  T  .  ˘  }  @  .  ı  Ö  @  .  ¯  è  F  .  B  ì  T  .  .  .  .  .  .  Û  C  .  £  ﬂ  Ç  Ü
+¥  {  ”  .  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  \     }  y  .  .  .  .  ë  Ω  €  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  ¥  .  .  .     ≥  “  .  n  n  @  .  Ò  ‘  B  .
+´  ÷  B  .  .  É  _  .  ˝  :  `  .  U  .  e  .  …  ¸  ﬁ  v  æ  |  ‘  w  é  |  ‘  w  .  .  .  .

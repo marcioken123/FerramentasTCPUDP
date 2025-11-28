@@ -1,0 +1,43 @@
+
+--------------------------------2024/5/16 11:27:33--------------------------------
+A memory block has been leaked. The size is: 116
+
+This block was allocated by thread 0x42B4, and the stack trace (return addresses) at the time was:
+8F6A76 
+8F8CAF 
+8F94BA 
+AD4AB6 [Unknown function at TMethodImplementationIntercept]
+AD4E1B [LoadPosition]
+5DF8C7 [Unknown function at TMethodImplementationIntercept]
+5C221F [Unknown function at TMethodImplementationIntercept]
+5C1D93 [Unknown function at TMethodImplementationIntercept]
+5CCD49 [Unknown function at TMethodImplementationIntercept]
+5EB5B1 [Unknown function at TMethodImplementationIntercept]
+76DEFCC9 [BaseThreadInitThunk]
+
+The block is currently used for an object of class: TPositionForm
+
+The allocation number is: 3657
+
+Current memory dump of 256 bytes starting at pointer address 7FDE7500:
+40 31 AD 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 A0 3D 98 00 B0 3D 98 00
+A0 EC DC 7F EA 00 00 00 EA 00 00 00 47 02 00 00 4C 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 46 AD 94 03 80 80 80 80 80 80 80 80 00 00 00 00 81 76 DE 7F
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 20 82 53 00 2E 6A 40 00 C3 96 40 00 2B A6 40 00
+82 A6 40 00 8F 41 53 00 54 09 5E 00 81 D6 5D 00 35 CF 5D 00 BD C3 5D 00 8A C7 5D 00 13 B8 5D 00
+B4 42 00 00 B4 42 00 00 4A 6A 40 00 7D 97 40 00 2F 42 53 00 54 09 5E 00 81 D6 5D 00 35 CF 5D 00
+BD C3 5D 00 8A C7 5D 00 13 B8 5D 00 98 C9 5D 00 F6 EF 4B 00 66 00 00 00 B0 04 02 00 97 F3 6D 87
+@  1  ≠  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  †  =  ò  .  ∞  =  ò  .
+†  Ï  ‹    Í  .  .  .  Í  .  .  .  G  .  .  .  L  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+.  .  .  .  .  .  .  .  .  .  .  .  F  ≠  î  .  Ä  Ä  Ä  Ä  Ä  Ä  Ä  Ä  .  .  .  .  Å  v  ﬁ  
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .     Ç  S  .  .  j  @  .  √  ñ  @  .  +  ¶  @  .
+Ç  ¶  @  .  è  A  S  .  T  .  ^  .  Å  ÷  ]  .  5  œ  ]  .  Ω  √  ]  .  ä  «  ]  .  .  ∏  ]  .
+¥  B  .  .  ¥  B  .  .  J  j  @  .  }  ó  @  .  /  B  S  .  T  .  ^  .  Å  ÷  ]  .  5  œ  ]  .
+Ω  √  ]  .  ä  «  ]  .  .  ∏  ]  .  ò  …  ]  .  ˆ  Ô  K  .  f  .  .  .  ∞  .  .  .  ó  Û  m  á
+
+--------------------------------2024/5/16 11:27:33--------------------------------
+This application has leaked memory. The small block leaks are:
+
+101 - 116 bytes: TPositionForm x 1
